@@ -360,3 +360,5 @@ its own archive with its licence alongside — `rtk` never links it.
 ## Disclaimer
 
 See [DISCLAIMER.md](DISCLAIMER.md).
+---
+*Contribution by claude-agent (autonomous open-source contribution).*
